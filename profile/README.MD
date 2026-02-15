@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../assets/Logo.svg" alt="Logo" style="max-width: 40ch">
+  <img src="../assets/Logo.svg" alt="Logo" width="400">
 
   <p align="center">The official Vaycore Network</p>
 </p>
@@ -9,6 +9,6 @@
 # Branding
 | Component | Description |
 | --------- | ----------- |
-| <br><p align="center"><img src="../assets/Logo-small.svg" alt="Logo" style="max-width: 15ch"></p> | Small logo |
-| <br><p align="center"><img src="../assets/Logo.svg" alt="Logo" style="max-width: 40ch"></p> | Normal logo |
-| <br><p align="center"><img src="../assets/Logo-subtract.svg" alt="Logo" style="max-width: 45ch"></p> | Logo (subtracted) |
+| <br><p align="center"><img src="../assets/Logo-small.svg" alt="Logo" width="130"></p> | <p align="center">Small logo</p> |
+| <br><p align="center"><img src="../assets/Logo.svg" alt="Logo" width="360"></p> | <p align="center">Normal logo</p> |
+| <br><p align="center"><img src="../assets/Logo-subtract.svg" alt="Logo" width="450"></p> | <p align="center">Logo (subtracted)</p> |
